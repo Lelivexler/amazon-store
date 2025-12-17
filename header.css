@@ -76,7 +76,7 @@ header {
     margin-right: 15px;
     cursor: pointer;
     text-align: center;
-    font-size: 18px;
+    font-size: 17px;
     border: transparent 1px solid;
     border-radius: 5px;
     padding: 5px;
@@ -105,10 +105,19 @@ header {
 }
 
 .cart-icon {
-    width: 50px;
+    width: 43px;
+}
+
+.cart-quantity {
+    position: absolute;
+    margin-left: 20px;
+    margin-top: -5px;
+    color: rgb(225, 159, 4);
+    font-weight: bold;
+    font-size: 18px;
 }
 
 .cart-text {
     text-align: center;
-    font-size: 18px;
+    font-size: 17px;
 }
