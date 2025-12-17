@@ -1,0 +1,114 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    top: 0;
+    position: sticky;
+}
+
+.left-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 7px;
+    margin-bottom: 7px;
+    margin-left: 15px;
+    border: transparent 1px solid;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.left-section:hover {
+    border: white 1px solid;
+    padding: 5px;
+}
+
+.logo {
+    height: 30px;
+    width: 100px;
+    cursor: pointer;
+}
+
+.middle-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    max-width: 700px;
+}
+
+.search-bar {
+    width: 600px;
+    height: 30px;
+    font-size: 14px;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 10px;
+}
+
+.search-button {
+    width: 50px;
+    height: 42px;
+    border: none;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    margin-left: -8px;
+    background-color: rgb(225, 159, 4);
+    cursor: pointer;
+}
+
+.search-icon {
+    height: 26px;
+    width: 26px;
+    margin-top: 3px;
+}
+
+.right-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.Returns-Orders {
+    margin-top: 7px;
+    margin-bottom: 7px;
+    margin-right: 15px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 18px;
+    border: transparent 1px solid;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.Returns-Orders:hover {
+    border: white 1px solid;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.cart {
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+    cursor: pointer;
+    border: transparent 1px solid;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.cart:hover {
+    border: white 1px solid;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.cart-icon {
+    width: 50px;
+}
+
+.cart-text {
+    text-align: center;
+    font-size: 18px;
+}

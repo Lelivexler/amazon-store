@@ -1,0 +1,98 @@
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+
+}
+
+.product-container {
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid lightgray;
+    border-bottom: 1px solid lightgray;
+    padding: 30px 30px;
+}
+
+.image-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 180px;
+    margin-bottom: 15px;
+}
+
+.product-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.product-name {
+    display: flex;
+    align-items: flex-start;
+    height: 50px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+
+.product-quantity,
+.product-price {
+    display: flex;
+    align-items: flex-start;
+    height: 30px;
+    margin-bottom: 15px;
+    margin-left: 10px;
+}
+
+.quantity-button {
+    border-radius: 3px;
+    border: 0.1px solid black;
+    cursor: pointer;
+    width: 50px;
+    height: 25px;
+}
+
+.product-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.add-product {
+    background-color: rgb(225, 159, 4);
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    align-items: center;
+    width: 150px;
+}
+
+.like-button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+
+@media (max-width: 500px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 501px) and (max-width: 850px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 851px) and (max-width: 1199px) {
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (min-width: 1200px) {
+    .product-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+}
