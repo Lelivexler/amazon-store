@@ -1,42 +1,129 @@
 body {
     margin: 0;
+    font-size: 18px;
 }
 
-.header {
+.main {
+    margin: 50px 200px;
+}
+
+.chackout-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 120px;
+}
+
+.cart {
     display: flex;
-    width: 100%;
-    background-color: black;
-    top: 0;
-    position: sticky;
-    justify-content: space-between;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 700px;
+    height: 800px;
+}
+
+.payment-summery {
+    width: 500px;
+    height: 700px;
+    border: 1px solid black;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 700px;
+    height: 200px;
+    margin-top: 30px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.image-box {
+    display: flex;
+    justify-content: center;
     align-items: center;
 }
 
-.righ-section {
-    display: flex;
-    justify-content: center;
-
-}
-
-.middle-section {
-    display: flex;
-    justify-content: center;
-}
-
-.logo {
+.product-image {
     width: 100px;
-    padding: 20px;
-    
-
 }
 
-.backArrow {
-    width: 50px;
-    background-color: black;
-    color: white;
+.product-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 25px;
 }
 
-.headline{
-    font-size: 30px;
-    margin-left: 50px;
+.delivery-option {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-top: 25px;
+}
+
+.payment-summery {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 30px;
+    width: 250px;
+    height: 280px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+.payment-info {
+    margin-bottom: 25px;
+}
+
+.summery-headline {
+    font-weight: 700;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.num-of-items,
+.cost-after-tax,
+.cost-before-tax,
+.shipping-cost {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.cost-before-tax {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.tax-price {
+    border-top: 0.5px solid lightgray;
+}
+
+.final-cost {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 20px;
+    border-top: 0.5px solid lightgray;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.payment-button {
+    width: 400px;
+    font-size: 20px;
+    border-radius: 30px;
+    padding: 7px 15px;
+    background-color: rgb(225, 159, 4);
+    border: none;
+    cursor: pointer;
 }

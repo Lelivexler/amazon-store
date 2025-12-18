@@ -1,0 +1,53 @@
+.header {
+    display: flex;
+    width: 100%;
+    background-color: black;
+    top: 0;
+    position: sticky;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.righ-section {
+    display: flex;
+    justify-content: center;
+}
+
+.middle-section {
+    display: flex;
+    justify-content: center;
+}
+
+.logo {
+    width: 100px;
+    padding: 10px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    margin: 15px;
+}
+
+.logo:hover {
+    border: 1px solid white;
+    border-radius: 5px;
+    margin: 15px;
+}
+
+.backArrow {
+    width: 50px;
+    background-color: black;
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    margin: 15px;
+}
+
+.backArrow:hover {
+    border: 1px solid white;
+    border-radius: 5px;
+    margin: 15px;
+}
+
+.headline {
+    width: 100%;
+    font-size: 30px;
+}

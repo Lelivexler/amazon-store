@@ -7,20 +7,80 @@
     <title>Checkout</title>
     <link rel="icon" href="pics/icons/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="checkout/checkout.css">
+    <link rel="stylesheet" href="checkout/header.css">
 </head>
 
 <body>
     <header class="header">
-        <div class="left-section">
-            <img class="backArrow" src="pics/icons/backArrow.png">
-        </div>
-        <div class="middle-section">
-            <img class="logo" src="pics/amazon-logo-white.png">
-        </div>
-
+        <a href="amazon.html">
+            <div class="left-section">
+                <img class="backArrow" src="pics/icons/backArrow.png">
+            </div>
+        </a>
+        <a href="amazon.html">
+            <div class="middle-section">
+                <img class="logo" src="pics/amazon-logo-white.png">
+            </div>
+        </a>
     </header>
 
-    <p class="headline" >your shopping cart</p>
+    <main class="main">
+        <div class="headline">your shopping cart</div>
+
+        <section class="chackout-grid">
+
+            <div class="cart">
+                <div class="product-container">
+                    <div class="image-box">
+                        <img class="product-image" src="pics/apple airpods max.webp">
+                    </div>
+                    <div class="product-info">
+                        <p>apple airpods max
+                            <br>
+                            price
+                            <br>
+                            price
+                        </p>
+                    </div>
+                    <div class="delivery-option">
+                        <p>Choose a delivery option:</p>
+                    </div>
+                </div>
+                <div class="product-container"></div>
+            </div>
+
+            <div class="payment-summery">
+                <div class="payment-info">
+                    <div class="summery-headline">order summery</div>
+                    <div class="num-of-items">
+                        <div>items(3)</div>
+                        <div>$42.75</div>
+                    </div>
+                    <div class="shipping-cost">
+                        <div>Shipping & handling:</div>
+                        <div>$4.99</div>
+                    </div>
+                    <div class="cost-before-tax">
+                        <div>Total before tax:</div>
+                        <div class="tax-price">$4.99</div>
+                    </div>
+                    <div class="cost-after-tax">
+                        <div>Estimated tax (10%):</div>
+                        <div>$4.99</div>
+                    </div>
+                    <div class="final-cost">
+                        <div>Order total:</div>
+                        <div>$4.99</div>
+                    </div>
+                </div>
+                <div class="button-container">
+                    <button class="payment-button">place your order</button>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
 
 </body>
 
