@@ -1,8 +1,18 @@
 /*כדי לשלב את ה-html עם ה-js צריך קודם כל לשמור את המידע של html ואז צריך לשלב את ה-html*/
 /*נעשה מערך של כל המוצרים ואז נעבור בלולאה על קטע קוד של html וכל פעם נכניס מוצר אחר ע"פ הלולאה*/
 
-import { cart } from './cart.js';
+import { cart, addToCart } from './cart.js';
 import { products } from './products_data.js';
+
+
+function updateCartQuantity() {
+    let totalCartQuantity = 0;
+
+    cart.forEach((item) => {
+        totalCartQuantity += item.quantity;
+    });
+    document.querySelector('.js-cart-quantity').innerHTML = totalCartQuantity;
+}
 
 let productsHTML = '';
 products.forEach((product) => {
@@ -49,30 +59,8 @@ document.querySelectorAll('.js-add-to-cart')
     .forEach((button) => {
         button.addEventListener('click', () => {
             const productId = button.dataset.productId;
-
-            let matchingItem;
-
-            cart.forEach((item) => {
-                if (item.productId === productId) {
-                    matchingItem = item;
-                }
-            });
-
-            if (matchingItem) {
-                matchingItem.quantity += 1;
-            } else {
-                cart.push({
-                    productId: productId,
-                    quantity: 1
-                });
-            }
-            let totalCartQuantity = 0;
-
-            cart.forEach((item) => {
-                totalCartQuantity += item.quantity;
-            });
-            document.querySelector('.js-cart-quantity').innerHTML = totalCartQuantity;
-
+            addToCart(productId);
+            updateCartQuantity();
             console.log(cart);
         });
     });
