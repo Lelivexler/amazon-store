@@ -1,5 +1,14 @@
 //רשימת המוצרים שמוספים לסל
-export const cart = [];
+export const cart = [
+    {
+        productId: 'p2',
+        quantity: 1
+    },
+    {
+        productId: 'p2',
+        quantity: 1
+    }
+];
 
 
 export function addToCart(productId) {

@@ -10,7 +10,7 @@ body {
 .chackout-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    column-gap: 120px;
+    column-gap: 150px;
 }
 
 .cart {
@@ -22,20 +22,23 @@ body {
     height: 800px;
 }
 
-.payment-summery {
-    width: 500px;
-    height: 700px;
-    border: 1px solid black;
-}
-
 .product-container {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
     width: 700px;
-    height: 200px;
+    height: 220px;
     margin-top: 30px;
     border: 1px solid black;
     border-radius: 10px;
+}
+
+.delivery-date {
+    padding: 20px 40px;
+    margin-bottom: 10px;
+}
+
+.product-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-bottom: 20px;
 }
 
 .image-box {
@@ -71,10 +74,7 @@ body {
     height: 280px;
     margin-top: 30px;
     border-radius: 10px;
-}
-
-.payment-info {
-    margin-bottom: 25px;
+    border: 1px solid black;
 }
 
 .summery-headline {
@@ -83,9 +83,12 @@ body {
     margin-bottom: 25px;
 }
 
+.payment-info {
+    margin-bottom: 25px;
+}
+
 .num-of-items,
 .cost-after-tax,
-.cost-before-tax,
 .shipping-cost {
     display: flex;
     flex-direction: row;
