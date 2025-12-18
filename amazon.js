@@ -28,7 +28,7 @@ products.forEach((product) => {
                 </select>
             </div>
             <div class="product-buttons">
-                <button class="add-product" data-product-id = "${product.id}">add to cart</button>
+                <button class="add-product js-add-to-cart" data-product-id = "${product.id}">add to cart</button>
                 <button class="like-button">
                     <svg class="heart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
                         <path fill="white" stroke="black" stroke-width="1"
@@ -41,7 +41,7 @@ products.forEach((product) => {
 document.querySelector('.product-grid').innerHTML = productsHTML;
 
 //בגלל שיש הרבה כפתורים של הוספה לעגלה עושים querySelectorAll
-document.querySelectorAll('.add-product')
+document.querySelectorAll('.js-add-to-cart')
     .forEach((button) => {
         button.addEventListener('click', () => {
             const productId = button.dataset.productId;
@@ -62,6 +62,13 @@ document.querySelectorAll('.add-product')
                     quantity: 1
                 });
             }
+            let totalCartQuantity = 0;
+
+            cart.forEach((item) => {
+                totalCartQuantity += item.quantity;
+            });
+            document.querySelector('.js-cart-quantity').innerHTML = totalCartQuantity;
+
             console.log(cart);
         });
     });
