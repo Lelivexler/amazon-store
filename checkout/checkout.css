@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    width: 100%;
+    background-color: black;
+    top: 0;
+    position: sticky;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.righ-section {
+    display: flex;
+    justify-content: center;
+
+}
+
+.middle-section {
+    display: flex;
+    justify-content: center;
+}
+
+.logo {
+    width: 100px;
+    padding: 20px;
+    
+
+}
+
+.backArrow {
+    width: 50px;
+    background-color: black;
+    color: white;
+}
+
+.headline{
+    font-size: 30px;
+    margin-left: 50px;
+}

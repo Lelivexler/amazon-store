@@ -87,6 +87,10 @@ header {
     border-radius: 5px;
     padding: 5px;
 }
+.return-and-orders-page-link{
+    color: white;
+    text-decoration: none;
+}
 
 .cart {
     display: flex;
@@ -120,4 +124,8 @@ header {
 .cart-text {
     text-align: center;
     font-size: 17px;
+}
+.cart-link{
+    color: white;
+    text-decoration: none;
 }

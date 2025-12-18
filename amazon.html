@@ -6,15 +6,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amazon</title>
     <link rel="icon" href="pics/icons/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="general.css">
-    <link rel="stylesheet" href="header.css">
-    <link rel="stylesheet" href="products.css">
+    <link rel="stylesheet" href="amazon/general.css">
+    <link rel="stylesheet" href="amazon/header.css">
+    <link rel="stylesheet" href="amazon/products.css">
 </head>
 
 <body>
     <header class="header">
         <div class="left-section">
-            <img src="pics/amazon-logo-white.png" class="logo">
+            <a href="amazon.html">
+                <img src="pics/amazon-logo-white.png" class="logo">
+            </a>
         </div>
 
         <div class="middle-section">
@@ -26,15 +28,19 @@
         </div>
 
         <div class="right-section">
-            <div class="Returns-Orders">Returns <br>& Orders</div>
-            <div class="cart">
-                <div class="Shopping-Cart">
-                    <div class="cart-quantity js-cart-quantity">0</div>
-                    <img src="pics/icons/cart-icon.png" class="cart-icon">
+            <a class="return-and-orders-page-link" href="returns&orders.html">
+                <div class="Returns-Orders">Returns <br>& Orders</div>
+            </a>
+            <a class="cart-link" href="chackout.html">
+                <div class="cart">
+                    <div class="Shopping-Cart">
+                        <div class="cart-quantity js-cart-quantity">0</div>
+                        <img src="pics/icons/cart-icon.png" class="cart-icon">
 
+                    </div>
+                    <div class="cart-text">Cart</div>
                 </div>
-                <div class="cart-text">Cart</div>
-            </div>
+            </a>
         </div>
 
     </header>
@@ -43,7 +49,6 @@
     </div>
 </body>
 
-<script src="products_data.js"></script>
-<script type="module" src="amazon.js"></script>
+<script type="module" src="amazon/amazon.js"></script>
 
 </html>
