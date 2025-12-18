@@ -1,2 +1,2 @@
 //רשימת המוצרים שמוספים לסל
-const cart = [];
+export const cart = [];

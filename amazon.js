@@ -1,5 +1,8 @@
 /*כדי לשלב את ה-html עם ה-js צריך קודם כל לשמור את המידע של html ואז צריך לשלב את ה-html*/
 /*נעשה מערך של כל המוצרים ואז נעבור בלולאה על קטע קוד של html וכל פעם נכניס מוצר אחר ע"פ הלולאה*/
+
+import { cart } from './cart.js';
+
 let productsHTML = '';
 products.forEach((product) => {
     productsHTML += `
