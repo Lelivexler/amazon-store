@@ -1,5 +1,5 @@
 /*מערך של כל המוצרים - כל מוצר הוא אובייקט במערך ואם רוצים להוסיף מוצר לאתר מוסיפים אותו כאובייקט נוסף במערך */
-const products = [
+export const products = [
     {
         id: 'p1',
         image: 'pics/iphone 17 pro.webp',

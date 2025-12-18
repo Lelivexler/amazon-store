@@ -2,6 +2,7 @@
 /*נעשה מערך של כל המוצרים ואז נעבור בלולאה על קטע קוד של html וכל פעם נכניס מוצר אחר ע"פ הלולאה*/
 
 import { cart } from './cart.js';
+import { products } from './products_data.js';
 
 let productsHTML = '';
 products.forEach((product) => {
