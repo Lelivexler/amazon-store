@@ -64,6 +64,13 @@ body {
     margin-bottom: 8px;
 }
 
+.update{
+    cursor: pointer;
+}
+
+.delete{
+    cursor: pointer;
+}
 .delivery-options {
     display: grid;
     grid-template-columns: 1fr;
