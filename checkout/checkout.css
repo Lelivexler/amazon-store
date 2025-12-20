@@ -55,14 +55,21 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    margin-top: 25px;
+
+}
+
+.product-text {
+    margin: 0;
 }
 
 .delivery-option {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    margin-top: 25px;
+}
+
+.delivery-option-text {
+    margin: 0;
 }
 
 .payment-summery {
@@ -89,6 +96,7 @@ body {
 
 .num-of-items,
 .cost-after-tax,
+.cost-before-tax,
 .shipping-cost {
     display: flex;
     flex-direction: row;
