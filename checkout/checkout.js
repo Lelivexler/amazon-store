@@ -23,15 +23,33 @@ cart.forEach((cartItem) => {
                             <img class="product-image" src="${matchingItem.image}">
                         </div>
                         <div class="product-info">
-                            <p class="product-text">${matchingItem.name}
-                                <br>
-                                ${(matchingItem.price / 100)}
-                                <br>
-                                ${cartItem.quantity}
-                            </p>
+                            <div class="product-text">${matchingItem.name}</div>
+                            <div class="product-text">${(matchingItem.price / 100)}</div>
+                            <div class="product-text">${cartItem.quantity}</div>
                         </div>
-                        <div class="delivery-option">
-                            <p class="delivery-option-text">Choose a delivery option:</p>
+                        <div class="delivery-options">
+                            <div class="delivery-option-title">Choose a delivery option:</div>
+                            <label class="delivery-option">
+                                <input type="radio" name="delivery" />
+                                <div class="delivery-text">
+                                    <div class="delivery-date-option">Monday, December 22</div>
+                                    <div class="delivery-price">$9.99 - Shipping</div>
+                                </div>
+                            </label>
+                            <label class="delivery-option">
+                                <input type="radio" name="delivery" />
+                                <div class="delivery-text">
+                                    <div class="delivery-date-option">Monday, December 22</div>
+                                    <div class="delivery-price">$9.99 - Shipping</div>
+                                </div>
+                            </label>
+                            <label class="delivery-option">
+                                <input type="radio" name="delivery" />
+                                <div class="delivery-text">
+                                    <div class="delivery-date-option">Monday, December 22</div>
+                                    <div class="delivery-price">$9.99 - Shipping</div>
+                                </div>
+                            </label>
                         </div>
                     </div>
                 </div>

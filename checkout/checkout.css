@@ -24,21 +24,23 @@ body {
 
 .product-container {
     width: 700px;
-    height: 220px;
+    height: 270px;
     margin-top: 30px;
     border: 1px solid black;
     border-radius: 10px;
 }
 
 .delivery-date {
-    padding: 20px 40px;
-    margin-bottom: 10px;
+    padding-left: 40px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+
 }
 
 .product-content {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    margin-bottom: 20px;
+    margin: 20px;
 }
 
 .image-box {
@@ -59,18 +61,48 @@ body {
 }
 
 .product-text {
+    margin-bottom: 8px;
+}
+
+.delivery-options {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 12px;
+}
+
+/* הכותרת */
+.delivery-option-title {
+    font-weight: bold;
     margin: 0;
 }
 
+/* כל אופציית משלוח */
 .delivery-option {
+    display: grid;
+    grid-template-columns: 20px 1fr;
+    column-gap: 10px;
+    align-items: start;
+    cursor: pointer;
+}
+
+/* הרדיו */
+.delivery-option input[type="radio"] {
+    margin-top: 4px;
+}
+
+/* הטקסט */
+.delivery-text {
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
 }
 
-.delivery-option-text {
-    margin: 0;
+.delivery-date-option {}
+
+.delivery-price {
+    font-size: 14px;
+    color: #555;
 }
+
 
 .payment-summery {
     display: flex;
