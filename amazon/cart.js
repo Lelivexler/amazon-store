@@ -1,15 +1,25 @@
 //רשימת המוצרים שמוספים לסל
-export let cart = [
-    {
-        productId: 'p2',
-        quantity: 1
-    },
-    {
-        productId: 'p4',
-        quantity: 2
-    }
-];
+export let cart = JSON.parse(localStorage.getItem('cart'));
 
+if (!cart) {
+    cart =
+
+        [
+            {
+                productId: 'p2',
+                quantity: 1
+            },
+            {
+                productId: 'p4',
+                quantity: 2
+            }
+        ];
+
+}
+
+function saveToStorage() {
+    localStorage.setItem('cart', JSON.stringify(cart));
+}
 
 export function addToCart(productId) {
     let matchingItem;
@@ -28,6 +38,7 @@ export function addToCart(productId) {
             quantity: 1
         });
     }
+    saveToStorage();
 }
 
 export function removeFromCart(productId) {
@@ -40,4 +51,6 @@ export function removeFromCart(productId) {
     });
 
     cart = newCart;
+
+    saveToStorage();
 }
