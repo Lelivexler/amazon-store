@@ -17,7 +17,7 @@ cart.forEach((cartItem) => {
 
     });
     cartHTML += `
-    <div class="product-container">
+    <div class="product-container js-product-container${matchingItem.id}">
                     <div class="delivery-date">Delivery date: Tuesday, December 23</div>
                     <div class="product-content">
                         <div class="image-box">
@@ -65,5 +65,9 @@ document.querySelectorAll('.js-delete').forEach((item) => {
     item.addEventListener('click', () => {
         const productId = item.dataset.productId;
         removeFromCart(productId);
+
+        const productInTheCart = document.querySelector(`.js-product-container${productId}`);
+        productInTheCart.remove();
     });
 });
+
