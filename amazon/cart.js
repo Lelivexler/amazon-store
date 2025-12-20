@@ -5,8 +5,8 @@ export const cart = [
         quantity: 1
     },
     {
-        productId: 'p2',
-        quantity: 1
+        productId: 'p4',
+        quantity: 2
     }
 ];
 

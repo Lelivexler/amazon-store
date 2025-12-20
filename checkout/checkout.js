@@ -1,5 +1,6 @@
 import { cart } from '../amazon/cart.js';
 import { products } from '../amazon/products_data.js';
+import { formatCurrancy } from '../utils/money.js';
 
 let cartHTML = '';
 
@@ -24,27 +25,27 @@ cart.forEach((cartItem) => {
                         </div>
                         <div class="product-info">
                             <div class="product-text">${matchingItem.name}</div>
-                            <div class="product-text">${(matchingItem.price / 100)}</div>
+                            <div class="product-text">${formatCurrancy(matchingItem.price)}</div>
                             <div class="product-text">${cartItem.quantity}</div>
                         </div>
                         <div class="delivery-options">
                             <div class="delivery-option-title">Choose a delivery option:</div>
                             <label class="delivery-option">
-                                <input type="radio" name="delivery" />
+                                <input type="radio" name="${matchingItem.id}" />
                                 <div class="delivery-text">
                                     <div class="delivery-date-option">Monday, December 22</div>
                                     <div class="delivery-price">$9.99 - Shipping</div>
                                 </div>
                             </label>
                             <label class="delivery-option">
-                                <input type="radio" name="delivery" />
+                                <input type="radio" name="${matchingItem.id}" />
                                 <div class="delivery-text">
                                     <div class="delivery-date-option">Monday, December 22</div>
                                     <div class="delivery-price">$9.99 - Shipping</div>
                                 </div>
                             </label>
                             <label class="delivery-option">
-                                <input type="radio" name="delivery" />
+                                <input type="radio" name="${matchingItem.id}" />
                                 <div class="delivery-text">
                                     <div class="delivery-date-option">Monday, December 22</div>
                                     <div class="delivery-price">$9.99 - Shipping</div>

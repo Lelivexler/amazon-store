@@ -3,6 +3,7 @@
 
 import { cart, addToCart } from './cart.js';
 import { products } from './products_data.js';
+import { formatCurrancy } from '../utils/money.js';
 
 
 function updateCartQuantity() {
@@ -25,7 +26,7 @@ products.forEach((product) => {
                 <p>${product.name}</p>
             </div>
             <div class="product-price">
-                <p class="price">$${(product.price / 100).toFixed(2)}</p>
+                <p class="price">$${formatCurrancy(product.price)}</p>
             </div>
             <div class="product-quantity">
                 <select class="quantity-button">
