@@ -7,11 +7,13 @@ if (!cart) {
         [
             {
                 productId: 'p2',
-                quantity: 1
+                quantity: 1,
+                deliveryOptionsId: '1'
             },
             {
                 productId: 'p4',
-                quantity: 2
+                quantity: 2,
+                deliveryOptionsId: '2'
             }
         ];
 
@@ -35,9 +37,11 @@ export function addToCart(productId) {
     } else {
         cart.push({
             productId: productId,
-            quantity: 1
+            quantity: 1,
+            deliveryOptionsId: '1'
         });
     }
+
     saveToStorage();
 }
 

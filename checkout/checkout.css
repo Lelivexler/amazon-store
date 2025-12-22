@@ -18,8 +18,7 @@ body {
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    width: 700px;
-    height: 800px;
+
 }
 
 .product-container {
@@ -64,13 +63,14 @@ body {
     margin-bottom: 8px;
 }
 
-.update{
+.update {
     cursor: pointer;
 }
 
-.delete{
+.delete {
     cursor: pointer;
 }
+
 .delivery-options {
     display: grid;
     grid-template-columns: 1fr;
@@ -103,7 +103,6 @@ body {
     flex-direction: column;
 }
 
-.delivery-date-option {}
 
 .delivery-price {
     font-size: 14px;
