@@ -3,6 +3,7 @@ import { products, getProducts } from '../amazon/products_data.js';
 import { formatCurrancy } from '../utils/money.js';
 import DayJS from 'https://unpkg.com/supersimpledev@8.5.0/dayjs/esm/index.js';
 import { deliveryOptions, getDeliveryOption } from './deliveryOptions.js';
+import { renderPaymentSummary } from './paymentSummary.js';
 
 
 export function renderOrderSummary() {
@@ -57,6 +58,7 @@ export function renderOrderSummary() {
 
             const productInTheCart = document.querySelector(`.js-product-container${productId}`);
             productInTheCart.remove();
+            renderPaymentSummary();
         });
     });
 
@@ -104,6 +106,7 @@ export function renderOrderSummary() {
             // קריאה לפונקציה עם הערכים הנכונים
             updateDeliveryOption(productId, deliveryOptionId);
             renderOrderSummary();
+            renderPaymentSummary();
         });
     });
 }
