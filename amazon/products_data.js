@@ -1,3 +1,15 @@
+export function getProducts(productId) {
+
+    let matchingItem;
+
+    products.forEach((product) => {
+        if (product.id === productId) {
+            matchingItem = product;
+        }
+    });
+    return matchingItem;
+}
+
 /*מערך של כל המוצרים - כל מוצר הוא אובייקט במערך ואם רוצים להוסיף מוצר לאתר מוסיפים אותו כאובייקט נוסף במערך */
 export const products = [
     {
