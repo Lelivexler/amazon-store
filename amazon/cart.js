@@ -58,3 +58,17 @@ export function removeFromCart(productId) {
 
     saveToStorage();
 }
+
+//פונקציה שמעדכנת את זמני המשלוח כאשר לוחצים על איזה סוג משלוח רוצים ומציגה מתי יגיע המשלוח בראש הקופסא של המוצר
+export function updateDeliveryOption(productId, deliveryOptionId) {
+    let matchingItem;
+
+    cart.forEach((item) => {
+        if (item.productId === productId) {
+            matchingItem = item;
+        }
+    });
+
+    matchingItem.deliveryOptionsId = deliveryOptionId;
+    saveToStorage();
+}
