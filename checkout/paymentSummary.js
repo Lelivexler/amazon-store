@@ -9,6 +9,7 @@ export function renderPaymentSummary() {
 
     let sumProductsPrice = 0;
     let ShippingPrice = 0;
+    let TotalQuantityOfProducts = 0;
 
     cart.forEach((item) => {
         const product = getProducts(item.productId);
@@ -16,6 +17,8 @@ export function renderPaymentSummary() {
 
         const deliveryOption = getDeliveryOption(item.deliveryOptionsId);
         ShippingPrice += deliveryOption.deliveryPrice;
+
+        TotalQuantityOfProducts += item.quantity;
     });
 
 
@@ -23,11 +26,13 @@ export function renderPaymentSummary() {
     const Tax = TotalBeforeTax * 0.1;
     const totalPriceOrder = TotalBeforeTax + Tax;
 
+
+
     const PaymentSummaryHTML = `
             <div class="payment-info">
                     <div class="summery-headline">order summery</div>
                     <div class="num-of-items">
-                        <div>items(3)</div>
+                        <div>items(${TotalQuantityOfProducts})</div>
                         <div>$${formatCurrancy(sumProductsPrice)}</div>
                     </div>
                     <div class="shipping-cost">
@@ -53,4 +58,5 @@ export function renderPaymentSummary() {
     
     `;
     document.querySelector('.js-payment-summary').innerHTML = PaymentSummaryHTML;
+
 }

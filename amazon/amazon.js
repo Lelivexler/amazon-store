@@ -54,6 +54,7 @@ products.forEach((product) => {
         </div>`
 });
 document.querySelector('.product-grid').innerHTML = productsHTML;
+updateCartQuantity();
 
 //בגלל שיש הרבה כפתורים של הוספה לעגלה עושים querySelectorAll
 document.querySelectorAll('.js-add-to-cart')
